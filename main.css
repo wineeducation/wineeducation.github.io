@@ -21,7 +21,8 @@
 –––––––––––––––––––––––––––––*/
 
 #masthead {
-	height:100lvh;
+	height:100vh;
+	height:100dvh;
 	margin-bottom: 4rem;
 	display:flex;
 	flex-flow:column;
