@@ -23,6 +23,10 @@ function sleep(ms) {
 //––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––
 
 async function loadFunctions() {
+    if ('scrollRestoration' in history) {
+        history.scrollRestoration = 'manual';
+    }
+    window.scrollTo(0, 0);
 
     masthead = document.getElementById('masthead');
     content = document.getElementById('content');
